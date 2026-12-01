@@ -1,0 +1,23 @@
+{
+  "project": "QQ-JK6",
+  "board": "esp32-s3-devkitc-1",
+  "idf_project": "jk-bms-6-s3",
+  "flash_size": "16MB",
+  "chip_id": 9,
+  "version": "QQ-JK6-039M-DUAL-INV-R1-20261201",
+  "version_code": 3913,
+  "release_date": "2026-12-01",
+  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039M-DUAL-INV-R1-20261201/firmware.ota.bin",
+  "firmware_size": 1554688,
+  "sha256": "ac47befc47356450fc8697fe1368f1e66c3b6a8dadda6026e011aada82e2e4ad",
+  "release_stage": "build_verified_device_pending",
+  "channel": "candidate",
+  "parent_version": "QQ-JK6-039L-INLINE-HOME-VISIBILITY-R1-20261112",
+  "changes": [
+    "融合與 INV 新增第二台 SGRE 逆變器，兩組獨立名稱、網址、啟用與 NVS 設定",
+    "INV1 保留原本 inv NVS；INV2 使用獨立 inv2 NVS，不覆蓋原資料",
+    "首頁顯示兩台獨立資料卡、JSON 輪詢及對應詳細頁",
+    "六顆 JK BLE 核心與既有 OTA 後端保持不變"
+  ],
+  "notes": "R8 compilation and offline regression verified. No device OTA. Official main/version.json remains pinned to 039L until device acceptance."
+}
