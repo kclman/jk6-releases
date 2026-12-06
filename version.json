@@ -4,16 +4,20 @@
   "idf_project": "jk-bms-6-s3",
   "flash_size": "16MB",
   "chip_id": 9,
-  "version": "QQ-JK6-039L-INLINE-HOME-VISIBILITY-R1-20261112",
-  "version_code": 3912,
-  "release_date": "2026-11-12",
-  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039L-INLINE-HOME-VISIBILITY-R1-20261112/firmware.ota.bin",
-  "firmware_size": 1544112,
-  "sha256": "9d08e2cf2688de50d1ad3ce564ff2698b246fd65f11676a7aa44844bd48f026a",
+  "version": "QQ-JK6-039M-DUAL-INV-R1-20261201",
+  "version_code": 3913,
+  "release_date": "2026-12-01",
+  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039M-DUAL-INV-R1-20261201/firmware.ota.bin",
+  "firmware_size": 1554688,
+  "sha256": "ac47befc47356450fc8697fe1368f1e66c3b6a8dadda6026e011aada82e2e4ad",
+  "release_stage": "build_verified_device_pending",
+  "channel": "candidate",
+  "parent_version": "QQ-JK6-039L-INLINE-HOME-VISIBILITY-R1-20261112",
   "changes": [
-    "藍牙設定六槽的「顯示於首頁」勾選框移至名稱右側，操作方式比照巨量版",
-    "移除全部藍牙的連線數量及操作說明文字、六槽上方藍色提示框與底部冗長說明",
-    "保留 039K 的緊湊型名稱管理下拉列與登入時的 GitHub 新版提醒",
-    "六槽獨立 BLE、首頁顯示偏好、MAC 管理、BLE 排程、Fusion/INV、NVS 及 OTA 後端保持不變"
-  ]
+    "融合與 INV 新增第二台 SGRE 逆變器，兩組獨立名稱、網址、啟用與 NVS 設定",
+    "INV1 保留原本 inv NVS；INV2 使用獨立 inv2 NVS，不覆蓋原資料",
+    "首頁顯示兩台獨立資料卡、JSON 輪詢及對應詳細頁",
+    "六顆 JK BLE 核心與既有 OTA 後端保持不變"
+  ],
+  "notes": "User-directed cloud update offer for 039M R8; build and offline regression verified. Physical OTA and live device acceptance pending. 039L remains the rollback baseline. Manual device confirmation required."
 }
