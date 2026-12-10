@@ -4,20 +4,20 @@
   "idf_project": "jk-bms-6-s3",
   "flash_size": "16MB",
   "chip_id": 9,
-  "version": "QQ-JK6-039N-FAMILY-LOAD-R1-20261211",
-  "version_code": 3914,
+  "version": "QQ-JK6-039O-INV-CARD-R1-20261211",
+  "version_code": 3915,
   "release_date": "2026-12-11",
-  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039N-FAMILY-LOAD-R1-20261211/firmware.ota.bin",
-  "firmware_size": 1556976,
-  "sha256": "4dd29fd047136b43138481351a244924d469c9984f6f36aaefb4f7567f0796f9",
+  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039O-INV-CARD-R1-20261211/firmware.ota.bin",
+  "firmware_size": 1559744,
+  "sha256": "d3f57de0704f803e502ccbe0cd36752ac321c138379f1e7ec59f5f64b003629f",
   "release_stage": "build_verified_device_pending",
   "channel": "candidate",
-  "parent_version": "QQ-JK6-039M-DUAL-INV-R1-20261201",
+  "parent_version": "QQ-JK6-039N-FAMILY-LOAD-R1-20261211",
   "changes": [
-    "兩台 SGRE 逆變器首頁卡片固定四大等分，右上電池電量與電壓／電流，右下市電與並網機輸出",
-    "家庭總負載＝市電＋並網機輸出；並網機輸出＝網側負載＋UPS 負載",
-    "沿用 SGRE 市電校正與方向，缺值不補零，維持兩台資料隔離",
-    "六顆 JK BLE 核心、NVS 與雲端 OTA 後端不變"
+    "兩台 INV 首頁卡片名稱簡化為總負載、並網輸出，電壓與電流僅顯示數值",
+    "電流正值充電綠、負值放電紅，零值及缺值中性色；放大分割格字體",
+    "每天藍 Classic R9／S3 R19 相容 API 分流解析；已提供的數值正常顯示，缺少獨立市電資料時顯示 --，推估總負載標記 ≈",
+    "保留 SGRE 原計算、雙逆變器隔離、NVS、BLE 與 OTA 後端"
   ],
-  "notes": "User-directed cloud update offer; firmware build and targeted offline tests verified. Physical OTA, display and live metering acceptance pending. Manual device confirmation required; 039L verified rollback retained, 039M previous cloud offer retained."
+  "notes": "User-directed cloud candidate. Build and offline regression verified. Classic live API read-only sampled; S3 source contract checked; C3 project not identified. Missing producer fields remain unknown. Browser screenshot preview reviewed at 320/430 px; strict vertical line-box metric warned; physical mobile and OTA acceptance pending. No device OTA. 039N/R9 rollback retained."
 }
