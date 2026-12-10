@@ -1,0 +1,23 @@
+{
+  "project": "QQ-JK6",
+  "board": "esp32-s3-devkitc-1",
+  "idf_project": "jk-bms-6-s3",
+  "flash_size": "16MB",
+  "chip_id": 9,
+  "version": "QQ-JK6-039N-FAMILY-LOAD-R1-20261211",
+  "version_code": 3914,
+  "release_date": "2026-12-11",
+  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039N-FAMILY-LOAD-R1-20261211/firmware.ota.bin",
+  "firmware_size": 1556976,
+  "sha256": "4dd29fd047136b43138481351a244924d469c9984f6f36aaefb4f7567f0796f9",
+  "release_stage": "build_verified_device_pending",
+  "channel": "candidate",
+  "parent_version": "QQ-JK6-039M-DUAL-INV-R1-20261201",
+  "changes": [
+    "兩台 SGRE 逆變器首頁卡片固定四大等分，右上電池電量與電壓／電流，右下市電與並網機輸出",
+    "家庭總負載＝市電＋並網機輸出；並網機輸出＝網側負載＋UPS 負載",
+    "沿用 SGRE 市電校正與方向，缺值不補零，維持兩台資料隔離",
+    "六顆 JK BLE 核心、NVS 與雲端 OTA 後端不變"
+  ],
+  "notes": "User-directed cloud update offer; firmware build and targeted offline tests verified. Physical OTA, display and live metering acceptance pending. Manual device confirmation required; 039L verified rollback retained, 039M previous cloud offer retained."
+}
