@@ -4,20 +4,20 @@
   "idf_project": "jk-bms-6-s3",
   "flash_size": "16MB",
   "chip_id": 9,
-  "version": "QQ-JK6-039M-DUAL-INV-R1-20261201",
-  "version_code": 3913,
-  "release_date": "2026-12-01",
-  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039M-DUAL-INV-R1-20261201/firmware.ota.bin",
-  "firmware_size": 1554688,
-  "sha256": "ac47befc47356450fc8697fe1368f1e66c3b6a8dadda6026e011aada82e2e4ad",
+  "version": "QQ-JK6-039N-FAMILY-LOAD-R1-20261211",
+  "version_code": 3914,
+  "release_date": "2026-12-11",
+  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039N-FAMILY-LOAD-R1-20261211/firmware.ota.bin",
+  "firmware_size": 1556976,
+  "sha256": "4dd29fd047136b43138481351a244924d469c9984f6f36aaefb4f7567f0796f9",
   "release_stage": "build_verified_device_pending",
   "channel": "candidate",
-  "parent_version": "QQ-JK6-039L-INLINE-HOME-VISIBILITY-R1-20261112",
+  "parent_version": "QQ-JK6-039M-DUAL-INV-R1-20261201",
   "changes": [
-    "融合與 INV 新增第二台 SGRE 逆變器，兩組獨立名稱、網址、啟用與 NVS 設定",
-    "INV1 保留原本 inv NVS；INV2 使用獨立 inv2 NVS，不覆蓋原資料",
-    "首頁顯示兩台獨立資料卡、JSON 輪詢及對應詳細頁",
-    "六顆 JK BLE 核心與既有 OTA 後端保持不變"
+    "兩台 SGRE 逆變器首頁卡片固定四大等分，右上電池電量與電壓／電流，右下市電與並網機輸出",
+    "家庭總負載＝市電＋並網機輸出；並網機輸出＝網側負載＋UPS 負載",
+    "沿用 SGRE 市電校正與方向，缺值不補零，維持兩台資料隔離",
+    "六顆 JK BLE 核心、NVS 與雲端 OTA 後端不變"
   ],
-  "notes": "User-directed cloud update offer for 039M R8; build and offline regression verified. Physical OTA and live device acceptance pending. 039L remains the rollback baseline. Manual device confirmation required."
+  "notes": "User-directed cloud update offer; firmware build and targeted offline tests verified. Physical OTA, display and live metering acceptance pending. Manual device confirmation required; 039L verified rollback retained, 039M previous cloud offer retained."
 }
