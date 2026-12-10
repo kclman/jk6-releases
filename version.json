@@ -4,20 +4,20 @@
   "idf_project": "jk-bms-6-s3",
   "flash_size": "16MB",
   "chip_id": 9,
-  "version": "QQ-JK6-039O-INV-CARD-R1-20261211",
-  "version_code": 3915,
+  "version": "QQ-JK6-039P-SOC-PRIORITY-R1-20261211",
+  "version_code": 3916,
   "release_date": "2026-12-11",
-  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039O-INV-CARD-R1-20261211/firmware.ota.bin",
-  "firmware_size": 1559744,
-  "sha256": "d3f57de0704f803e502ccbe0cd36752ac321c138379f1e7ec59f5f64b003629f",
+  "firmware": "https://raw.githubusercontent.com/kclman/jk6-releases/main/releases/QQ-JK6-039P-SOC-PRIORITY-R1-20261211/firmware.ota.bin",
+  "firmware_size": 1560688,
+  "sha256": "e2359bbba91f56e2a2e128df46b1d544f0a909a3b916208d4c359cccfa2902d5",
   "release_stage": "build_verified_device_pending",
   "channel": "candidate",
-  "parent_version": "QQ-JK6-039N-FAMILY-LOAD-R1-20261211",
+  "parent_version": "QQ-JK6-039O-INV-CARD-R1-20261211",
   "changes": [
-    "兩台 INV 首頁卡片名稱簡化為總負載、並網輸出，電壓與電流僅顯示數值",
-    "電流正值充電綠、負值放電紅，零值及缺值中性色；放大分割格字體",
-    "每天藍 Classic R9／S3 R19 相容 API 分流解析；已提供的數值正常顯示，缺少獨立市電資料時顯示 --，推估總負載標記 ≈",
-    "保留 SGRE 原計算、雙逆變器隔離、NVS、BLE 與 OTA 後端"
+    "雙逆變器電池電量區域60%，電壓及電流40%，電量優先放大",
+    "總負載移除估算符號，保留來源辨識及缺值保護",
+    "改善垂直行盒裁切與長數字顯示，維持卡片高度及四等分",
+    "每天藍硬體名稱更正：普通ESP32及ESP32-S3；原解析不變"
   ],
-  "notes": "User-directed cloud candidate. Build and offline regression verified. Classic live API read-only sampled; S3 source contract checked; C3 project not identified. Missing producer fields remain unknown. Browser screenshot preview reviewed at 320/430 px; strict vertical line-box metric warned; physical mobile and OTA acceptance pending. No device OTA. 039N/R9 rollback retained."
+  "notes": "User-directed cloud candidate. All seven regression suites and 32 browser card checks passed, at 320/360/390/430 px. ESPHome config and compile exit 0. No device OTA. R10 rollback retained; physical acceptance pending."
 }
